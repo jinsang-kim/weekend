@@ -1,0 +1,22 @@
+
+> weekend@0.1.0 lint
+> next lint
+
+
+./src/app/admin/page.tsx
+4:20  Error: 'formatTz' is defined but never used.  @typescript-eslint/no-unused-vars
+6:16  Error: 'Search' is defined but never used.  @typescript-eslint/no-unused-vars
+6:24  Error: 'Clock' is defined but never used.  @typescript-eslint/no-unused-vars
+41:6  Warning: React Hook useEffect has a missing dependency: 'fetchRecords'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+175:28  Error: 'LogIn' is not defined.  react/jsx-no-undef
+
+./src/app/api/admin/route.ts
+14:24  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/StudentClient.tsx
+50:14  Error: 'err' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/lib/prisma.ts
+8:3  Error: Unexpected var, use let or const instead.  no-var
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/basic-features/eslint#disabling-rules
