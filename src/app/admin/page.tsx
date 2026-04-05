@@ -106,6 +106,7 @@ export default function AdminPage() {
         alert(data.message)
       }
     } catch (error) {
+      console.error(error)
       alert('저장 중 오류가 발생했습니다.')
     } finally {
       setSubmittingStudent(false)
@@ -129,6 +130,7 @@ export default function AdminPage() {
         alert(data.message)
       }
     } catch (error) {
+      console.error(error)
       alert('삭제 중 오류가 발생했습니다.')
     }
   }
